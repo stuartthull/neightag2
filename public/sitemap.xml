@@ -15,6 +15,40 @@
     </url>
 
     <url>
+        <loc>https://www.neightag.com/about-us</loc>
+        <lastmod>2026-06-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/contact-us</loc>
+        <lastmod>2026-06-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/adding-a-farrier-entry</loc>
+        <lastmod>2026-10-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/faqs</loc>
+        <lastmod>2026-07-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/blog</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
         <loc>https://www.neightag.com/shop</loc>
         <lastmod>2026-10-07</lastmod>
         <changefreq>monthly</changefreq>
@@ -30,12 +64,7 @@
     <url>
         <loc>https://www.neightag.com/shop/high-viz-wrist-straps</loc>
     </url>
-    <url>
-        <loc>https://www.neightag.com/adding-a-farrier-entry</loc>
-        <lastmod>2026-10-07</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
+
     <url>
         <loc>https://www.neightag.com/shop/personalised-horsebox-poster</loc>
         <lastmod>2026-10-07</lastmod>
@@ -56,24 +85,33 @@
     </url>
 
     <url>
-        <loc>https://www.neightag.com/about-us</loc>
-        <lastmod>2026-06-23</lastmod>
+        <loc>https://www.neightag.com/shop/taptag</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.neightag.com/contact-us</loc>
-        <lastmod>2026-06-23</lastmod>
+        <loc>https://www.neightag.com/shop/travel-taptag-voucher</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.neightag.com/faqs</loc>
-        <lastmod>2026-07-23</lastmod>
+        <loc>https://www.neightag.com/shop/phone-cover</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/cookie-policy</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+
+    <url>
+        <loc>https://www.neightag.com/privacy-policy</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
     </url>
 
     <url>
